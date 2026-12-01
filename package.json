@@ -2,21 +2,25 @@
 	"name": "rotten-potatoes",
 	"version": "1.0.0",
 	"description": "Backend Web Project",
+	"license": "MIT",
+	"homepage": "https://github.com/noltron000/BEW-1-1_rotten-potatoes#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/noltron000/BEW-1-1_rotten-potatoes.git"
+	},
+	"bugs": {
+		"url": "https://github.com/noltron000/BEW-1-1_rotten-potatoes/issues"
+	},
+	"author": {
+		"name": "Nolan Kovacik",
+		"email": "noltron000@gmail.com",
+		"url": "https://nebuloid.dev/"
+	},
 	"main": "app.js",
 	"scripts": {
 		"start": "node app.js",
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/noltron000/BEW-1-1_rotten-potatoes.git"
-	},
-	"author": "noltron000",
-	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/noltron000/BEW-1-1_rotten-potatoes/issues"
-	},
-	"homepage": "https://github.com/noltron000/BEW-1-1_rotten-potatoes#readme",
 	"dependencies": {
 		"body-parser": "^1.18.3",
 		"chai": "^4.1.2",
