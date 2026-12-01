@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Contractor Project
 This project is based off of another repository. See https://github.com/noltron000/BEW-1-1_rotten-potatoes for fork details.
 
